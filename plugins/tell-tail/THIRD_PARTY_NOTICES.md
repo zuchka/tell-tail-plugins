@@ -14,6 +14,7 @@ Declared licenses and bundled license texts.
 - axum-0.8.9: MIT; source: https://crates.io/crates/axum/0.8.9
 - base64-0.23.1: MIT OR Apache-2.0; source: https://crates.io/crates/base64/0.23.1
 - bitflags-2.13.2: MIT OR Apache-2.0; source: https://crates.io/crates/bitflags/2.13.2
+- block-buffer-0.12.1: MIT OR Apache-2.0; source: https://crates.io/crates/block-buffer/0.12.1
 - by_address-1.2.1: MIT OR Apache-2.0; source: https://crates.io/crates/by_address/1.2.1
 - bytes-1.12.1: MIT; source: https://crates.io/crates/bytes/1.12.1
 - castaway-0.2.4: MIT; source: https://crates.io/crates/castaway/0.2.4
@@ -25,15 +26,20 @@ Declared licenses and bundled license texts.
 - clap_lex-1.1.1: MIT OR Apache-2.0; source: https://crates.io/crates/clap_lex/1.1.1
 - colorchoice-1.0.5: MIT OR Apache-2.0; source: https://crates.io/crates/colorchoice/1.0.5
 - compact_str-0.9.1: MIT; source: https://crates.io/crates/compact_str/0.9.1
+- const-oid-0.10.3: Apache-2.0 OR MIT; source: https://crates.io/crates/const-oid/0.10.3
 - convert_case-0.10.0: MIT; source: https://crates.io/crates/convert_case/0.10.0
+- cpufeatures-0.3.1: MIT OR Apache-2.0; source: https://crates.io/crates/cpufeatures/0.3.1
 - crossterm-0.29.0: MIT; source: https://crates.io/crates/crossterm/0.29.0
+- crypto-common-0.2.2: MIT OR Apache-2.0; source: https://crates.io/crates/crypto-common/0.2.2
 - darling-0.24.1: MIT; source: https://crates.io/crates/darling/0.24.1
 - darling_core-0.24.1: MIT; source: https://crates.io/crates/darling_core/0.24.1
 - darling_macro-0.24.1: MIT; source: https://crates.io/crates/darling_macro/0.24.1
 - deranged-0.5.9: MIT OR Apache-2.0; source: https://crates.io/crates/deranged/0.5.9
 - derive_more-impl-2.1.1: MIT; source: https://crates.io/crates/derive_more-impl/2.1.1
 - derive_more-2.1.1: MIT; source: https://crates.io/crates/derive_more/2.1.1
+- digest-0.11.3: MIT OR Apache-2.0; source: https://crates.io/crates/digest/0.11.3
 - document-features-0.2.12: MIT OR Apache-2.0; source: https://crates.io/crates/document-features/0.2.12
+- dyn-clone-1.0.20: MIT OR Apache-2.0; source: https://crates.io/crates/dyn-clone/1.0.20
 - either-1.19.0: MIT OR Apache-2.0; source: https://crates.io/crates/either/1.19.0
 - equivalent-1.0.3: Apache-2.0 OR MIT; source: https://crates.io/crates/equivalent/1.0.3
 - errno-0.3.14: MIT OR Apache-2.0; source: https://crates.io/crates/errno/0.3.14
@@ -41,9 +47,15 @@ Declared licenses and bundled license texts.
 - filedescriptor-0.8.3: MIT; source: https://crates.io/crates/filedescriptor/0.8.3
 - find-msvc-tools-0.1.14: MIT OR Apache-2.0; source: https://crates.io/crates/find-msvc-tools/0.1.14
 - foldhash-0.2.0: Zlib; source: https://crates.io/crates/foldhash/0.2.0
+- futures-channel-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-channel/0.3.34
 - futures-core-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-core/0.3.34
+- futures-executor-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-executor/0.3.34
+- futures-io-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-io/0.3.34
+- futures-macro-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-macro/0.3.34
+- futures-sink-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-sink/0.3.34
 - futures-task-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-task/0.3.34
 - futures-util-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures-util/0.3.34
+- futures-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/futures/0.3.34
 - getrandom-0.2.17: MIT OR Apache-2.0; source: https://crates.io/crates/getrandom/0.2.17
 - getrandom-0.4.3: MIT OR Apache-2.0; source: https://crates.io/crates/getrandom/0.4.3
 - hashbrown-0.16.1: MIT OR Apache-2.0; source: https://crates.io/crates/hashbrown/0.16.1
@@ -54,6 +66,7 @@ Declared licenses and bundled license texts.
 - http-1.5.0: MIT OR Apache-2.0; source: https://crates.io/crates/http/1.5.0
 - httparse-1.10.1: MIT OR Apache-2.0; source: https://crates.io/crates/httparse/1.10.1
 - httpdate-1.0.3: MIT OR Apache-2.0; source: https://crates.io/crates/httpdate/1.0.3
+- hybrid-array-0.4.15: MIT OR Apache-2.0; source: https://crates.io/crates/hybrid-array/0.4.15
 - hyper-util-0.1.21: MIT; source: https://crates.io/crates/hyper-util/0.1.21
 - hyper-1.12.0: MIT; source: https://crates.io/crates/hyper/1.12.0
 - ident_case-1.0.1: MIT/Apache-2.0; source: https://crates.io/crates/ident_case/1.0.1
@@ -63,6 +76,8 @@ Declared licenses and bundled license texts.
 - is_terminal_polyfill-1.70.2: MIT OR Apache-2.0; source: https://crates.io/crates/is_terminal_polyfill/1.70.2
 - itertools-0.14.0: MIT OR Apache-2.0; source: https://crates.io/crates/itertools/0.14.0
 - itoa-1.0.18: MIT OR Apache-2.0; source: https://crates.io/crates/itoa/1.0.18
+- jiff-core-1.1.0: Unlicense OR MIT; source: https://crates.io/crates/jiff-core/1.1.0
+- jiff-1.1.0: Unlicense OR MIT; source: https://crates.io/crates/jiff/1.1.0
 - kasuari-0.4.12: MIT OR Apache-2.0; source: https://crates.io/crates/kasuari/0.4.12
 - libc-0.2.190: MIT OR Apache-2.0; source: https://crates.io/crates/libc/0.2.190
 - libm-0.2.16: MIT; source: https://crates.io/crates/libm/0.2.16
@@ -84,6 +99,7 @@ Declared licenses and bundled license texts.
 - palette_math-0.7.7: MIT OR Apache-2.0; source: https://crates.io/crates/palette_math/0.7.7
 - parking_lot-0.12.5: MIT OR Apache-2.0; source: https://crates.io/crates/parking_lot/0.12.5
 - parking_lot_core-0.9.12: MIT OR Apache-2.0; source: https://crates.io/crates/parking_lot_core/0.9.12
+- pastey-0.2.3: MIT OR Apache-2.0; source: https://crates.io/crates/pastey/0.2.3
 - percent-encoding-2.3.2: MIT OR Apache-2.0; source: https://crates.io/crates/percent-encoding/2.3.2
 - pin-project-lite-0.2.17: Apache-2.0 OR MIT; source: https://crates.io/crates/pin-project-lite/0.2.17
 - portable-atomic-1.15.0: Apache-2.0 OR MIT; source: https://crates.io/crates/portable-atomic/1.15.0
@@ -95,7 +111,10 @@ Declared licenses and bundled license texts.
 - ratatui-crossterm-0.1.2: MIT; source: https://crates.io/crates/ratatui-crossterm/0.1.2
 - ratatui-widgets-0.3.2: MIT; source: https://crates.io/crates/ratatui-widgets/0.3.2
 - ratatui-0.30.2: MIT; source: https://crates.io/crates/ratatui/0.30.2
+- ref-cast-impl-1.0.27: MIT OR Apache-2.0; source: https://crates.io/crates/ref-cast-impl/1.0.27
+- ref-cast-1.0.27: MIT OR Apache-2.0; source: https://crates.io/crates/ref-cast/1.0.27
 - ring-0.17.14: Apache-2.0 AND ISC; source: https://crates.io/crates/ring/0.17.14
+- rmcp-3.12.1: Apache-2.0; source: https://crates.io/crates/rmcp/3.12.1
 - rustc_version-0.4.1: MIT OR Apache-2.0; source: https://crates.io/crates/rustc_version/0.4.1
 - rustix-1.1.5: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT; source: https://crates.io/crates/rustix/1.1.5
 - rustls-pki-types-1.15.1: MIT OR Apache-2.0; source: https://crates.io/crates/rustls-pki-types/1.15.1
@@ -103,12 +122,16 @@ Declared licenses and bundled license texts.
 - rustls-0.23.46: Apache-2.0 OR ISC OR MIT; source: https://crates.io/crates/rustls/0.23.46
 - rustversion-1.0.23: MIT OR Apache-2.0; source: https://crates.io/crates/rustversion/1.0.23
 - ryu-1.0.23: Apache-2.0 OR BSL-1.0; source: https://crates.io/crates/ryu/1.0.23
+- schemars-1.2.3: MIT; source: https://crates.io/crates/schemars/1.2.3
+- schemars_derive-1.2.3: MIT; source: https://crates.io/crates/schemars_derive/1.2.3
 - scopeguard-1.2.0: MIT OR Apache-2.0; source: https://crates.io/crates/scopeguard/1.2.0
 - semver-1.0.28: MIT OR Apache-2.0; source: https://crates.io/crates/semver/1.0.28
 - serde-1.0.229: MIT OR Apache-2.0; source: https://crates.io/crates/serde/1.0.229
 - serde_core-1.0.229: MIT OR Apache-2.0; source: https://crates.io/crates/serde_core/1.0.229
 - serde_derive-1.0.229: MIT OR Apache-2.0; source: https://crates.io/crates/serde_derive/1.0.229
+- serde_derive_internals-0.30.0: MIT OR Apache-2.0; source: https://crates.io/crates/serde_derive_internals/0.30.0
 - serde_json-1.0.154: MIT OR Apache-2.0; source: https://crates.io/crates/serde_json/1.0.154
+- sha2-0.11.3: MIT OR Apache-2.0; source: https://crates.io/crates/sha2/0.11.3
 - shlex-2.0.1: MIT OR Apache-2.0; source: https://crates.io/crates/shlex/2.0.1
 - signal-hook-mio-0.2.5: MIT OR Apache-2.0; source: https://crates.io/crates/signal-hook-mio/0.2.5
 - signal-hook-registry-1.4.8: MIT OR Apache-2.0; source: https://crates.io/crates/signal-hook-registry/1.4.8
@@ -131,7 +154,9 @@ Declared licenses and bundled license texts.
 - thiserror-2.0.21: MIT OR Apache-2.0; source: https://crates.io/crates/thiserror/2.0.21
 - time-core-0.1.9: MIT OR Apache-2.0; source: https://crates.io/crates/time-core/0.1.9
 - time-0.3.55: MIT OR Apache-2.0; source: https://crates.io/crates/time/0.3.55
+- tinyvec-1.13.3: Zlib OR Apache-2.0 OR MIT; source: https://crates.io/crates/tinyvec/1.13.3
 - tokio-macros-2.7.2: MIT; source: https://crates.io/crates/tokio-macros/2.7.2
+- tokio-util-0.7.20: MIT; source: https://crates.io/crates/tokio-util/0.7.20
 - tokio-1.52.3: MIT; source: https://crates.io/crates/tokio/1.52.3
 - toml_datetime-0.6.11: MIT OR Apache-2.0; source: https://crates.io/crates/toml_datetime/0.6.11
 - toml_edit-0.22.27: MIT OR Apache-2.0; source: https://crates.io/crates/toml_edit/0.22.27
@@ -139,7 +164,13 @@ Declared licenses and bundled license texts.
 - tower-layer-0.3.3: MIT; source: https://crates.io/crates/tower-layer/0.3.3
 - tower-service-0.3.3: MIT; source: https://crates.io/crates/tower-service/0.3.3
 - tower-0.5.3: MIT; source: https://crates.io/crates/tower/0.5.3
+- tracing-attributes-0.1.31: MIT; source: https://crates.io/crates/tracing-attributes/0.1.31
+- tracing-core-0.1.36: MIT; source: https://crates.io/crates/tracing-core/0.1.36
+- tracing-0.1.44: MIT; source: https://crates.io/crates/tracing/0.1.44
+- typenum-1.20.1: MIT OR Apache-2.0; source: https://crates.io/crates/typenum/1.20.1
+- unicode-general-category-1.1.0: Apache-2.0; source: https://crates.io/crates/unicode-general-category/1.1.0
 - unicode-ident-1.0.27: (MIT OR Apache-2.0) AND Unicode-3.0; source: https://crates.io/crates/unicode-ident/1.0.27
+- unicode-normalization-0.1.26: (MIT OR Apache-2.0) AND Unicode-3.0; source: https://crates.io/crates/unicode-normalization/0.1.26
 - unicode-segmentation-1.13.3: MIT OR Apache-2.0; source: https://crates.io/crates/unicode-segmentation/1.13.3
 - unicode-truncate-2.0.1: MIT OR Apache-2.0; source: https://crates.io/crates/unicode-truncate/2.0.1
 - unicode-width-0.2.2: MIT OR Apache-2.0; source: https://crates.io/crates/unicode-width/0.2.2
@@ -148,6 +179,7 @@ Declared licenses and bundled license texts.
 - ureq-3.4.2: MIT OR Apache-2.0; source: https://crates.io/crates/ureq/3.4.2
 - utf8-zero-0.8.1: MIT OR Apache-2.0; source: https://crates.io/crates/utf8-zero/0.8.1
 - utf8parse-0.2.2: Apache-2.0 OR MIT; source: https://crates.io/crates/utf8parse/0.2.2
+- uuid-1.26.1: Apache-2.0 OR MIT; source: https://crates.io/crates/uuid/1.26.1
 - webpki-roots-1.0.10: CDLA-Permissive-2.0; source: https://crates.io/crates/webpki-roots/1.0.10
 - winnow-0.7.15: MIT; source: https://crates.io/crates/winnow/0.7.15
 - zeroize-1.9.1: Apache-2.0 OR MIT; source: https://crates.io/crates/zeroize/1.9.1
