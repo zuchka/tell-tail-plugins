@@ -43,6 +43,8 @@ Declared licenses and bundled license texts.
 - either-1.19.0: MIT OR Apache-2.0; source: https://crates.io/crates/either/1.19.0
 - equivalent-1.0.3: Apache-2.0 OR MIT; source: https://crates.io/crates/equivalent/1.0.3
 - errno-0.3.14: MIT OR Apache-2.0; source: https://crates.io/crates/errno/0.3.14
+- fallible-iterator-0.3.0: MIT/Apache-2.0; source: https://crates.io/crates/fallible-iterator/0.3.0
+- fallible-streaming-iterator-0.1.9: MIT/Apache-2.0; source: https://crates.io/crates/fallible-streaming-iterator/0.1.9
 - fastrand-2.5.0: Apache-2.0 OR MIT; source: https://crates.io/crates/fastrand/2.5.0
 - filedescriptor-0.8.3: MIT; source: https://crates.io/crates/filedescriptor/0.8.3
 - find-msvc-tools-0.1.14: MIT OR Apache-2.0; source: https://crates.io/crates/find-msvc-tools/0.1.14
@@ -81,6 +83,7 @@ Declared licenses and bundled license texts.
 - kasuari-0.4.12: MIT OR Apache-2.0; source: https://crates.io/crates/kasuari/0.4.12
 - libc-0.2.190: MIT OR Apache-2.0; source: https://crates.io/crates/libc/0.2.190
 - libm-0.2.16: MIT; source: https://crates.io/crates/libm/0.2.16
+- libsqlite3-sys-0.39.1: MIT; source: https://crates.io/crates/libsqlite3-sys/0.39.1
 - line-clipping-0.3.8: MIT OR Apache-2.0; source: https://crates.io/crates/line-clipping/0.3.8
 - litrs-1.0.1: MIT OR Apache-2.0; source: https://crates.io/crates/litrs/1.0.1
 - lock_api-0.4.14: MIT OR Apache-2.0; source: https://crates.io/crates/lock_api/0.4.14
@@ -101,7 +104,8 @@ Declared licenses and bundled license texts.
 - parking_lot_core-0.9.12: MIT OR Apache-2.0; source: https://crates.io/crates/parking_lot_core/0.9.12
 - pastey-0.2.3: MIT OR Apache-2.0; source: https://crates.io/crates/pastey/0.2.3
 - percent-encoding-2.3.2: MIT OR Apache-2.0; source: https://crates.io/crates/percent-encoding/2.3.2
-- pin-project-lite-0.2.17: Apache-2.0 OR MIT; source: https://crates.io/crates/pin-project-lite/0.2.17
+- pin-project-lite-0.2.19: Apache-2.0 OR MIT; source: https://crates.io/crates/pin-project-lite/0.2.19
+- pkg-config-0.3.34: MIT OR Apache-2.0; source: https://crates.io/crates/pkg-config/0.3.34
 - portable-atomic-1.15.0: Apache-2.0 OR MIT; source: https://crates.io/crates/portable-atomic/1.15.0
 - powerfmt-0.2.1: MIT OR Apache-2.0; source: https://crates.io/crates/powerfmt/0.2.1
 - proc-macro2-1.0.107: MIT OR Apache-2.0; source: https://crates.io/crates/proc-macro2/1.0.107
@@ -115,6 +119,7 @@ Declared licenses and bundled license texts.
 - ref-cast-1.0.27: MIT OR Apache-2.0; source: https://crates.io/crates/ref-cast/1.0.27
 - ring-0.17.14: Apache-2.0 AND ISC; source: https://crates.io/crates/ring/0.17.14
 - rmcp-3.12.1: Apache-2.0; source: https://crates.io/crates/rmcp/3.12.1
+- rusqlite-0.41.1: MIT; source: https://crates.io/crates/rusqlite/0.41.1
 - rustc_version-0.4.1: MIT OR Apache-2.0; source: https://crates.io/crates/rustc_version/0.4.1
 - rustix-1.1.5: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT; source: https://crates.io/crates/rustix/1.1.5
 - rustls-pki-types-1.15.1: MIT OR Apache-2.0; source: https://crates.io/crates/rustls-pki-types/1.15.1
@@ -180,6 +185,7 @@ Declared licenses and bundled license texts.
 - utf8-zero-0.8.1: MIT OR Apache-2.0; source: https://crates.io/crates/utf8-zero/0.8.1
 - utf8parse-0.2.2: Apache-2.0 OR MIT; source: https://crates.io/crates/utf8parse/0.2.2
 - uuid-1.26.1: Apache-2.0 OR MIT; source: https://crates.io/crates/uuid/1.26.1
+- vcpkg-0.2.15: MIT/Apache-2.0; source: https://crates.io/crates/vcpkg/0.2.15
 - webpki-roots-1.0.10: CDLA-Permissive-2.0; source: https://crates.io/crates/webpki-roots/1.0.10
 - winnow-0.7.15: MIT; source: https://crates.io/crates/winnow/0.7.15
 - zeroize-1.9.1: Apache-2.0 OR MIT; source: https://crates.io/crates/zeroize/1.9.1

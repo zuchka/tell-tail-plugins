@@ -21,6 +21,6 @@ codex plugin add tell-tail@tell-tail-plugins
 
 ## Package
 
-Plugin 0.5.0 bundles the Tell-Tail 0.5.0 executable built with the desktop-panel feature for macOS arm64. The [build record](plugins/tell-tail/build.json) identifies the [source commit](https://github.com/zuchka/tell-tail/tree/4d6ce92cdb6b6859f2e886e944780636b1184eb8) and executable checksum.
+Plugin 0.6.0 bundles the Tell-Tail 0.6.0 executable built with the desktop-panel feature for macOS arm64. The [build record](plugins/tell-tail/build.json) identifies the [source commit](https://github.com/zuchka/tell-tail/tree/5a98b7112c5c745c0b68d639be423fadc91ee3e4) and executable checksum.
 
 [Privacy policy](https://tell-tail.dev/privacy) · [Report an issue](https://github.com/zuchka/tell-tail/issues) · [License](plugins/tell-tail/LICENSE)
